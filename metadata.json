@@ -1,0 +1,5 @@
+{
+  "name": "HP Prime Web Clone - Engineering Edition",
+  "description": "A web-based recreation of the HP Prime calculator tailored for Mechanical Engineering. Features CAS via Gemini, 2D/3D Graphing, and Engineering Modules (Structures, Fluids, Thermo).",
+  "requestFramePermissions": []
+}
